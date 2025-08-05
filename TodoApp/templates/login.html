@@ -1,0 +1,37 @@
+{% include 'layout.html' %}
+    <div class="container mt-5">
+        <div class="card shadow-lg">
+            <div class="card-header bg-primary text-white text-center font-weight-bold">
+                Login to Your Account
+            </div>
+            <div class="card-body">
+                <form id="loginForm" method="POST" action="/auth/login">
+                    <div class="form-group mb-3">
+                        <label for="username">Username</label>
+                        <input
+                            type="text"
+                            class="form-control"
+                            name="username"
+                            id="username"
+                            autocomplete="username"
+                            required>
+                    </div>
+                    <div class="form-group mb-4">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            class="form-control"
+                            name="password"
+                            id="password"
+                            autocomplete="current-password"
+                            required>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100">Login</button>
+                </form>
+            </div>
+            <div class="card-footer text-center text-muted">
+                <a href="/auth/register-page">Don't have an account? Register</a>
+            </div>
+        </div>
+    </div>
+
